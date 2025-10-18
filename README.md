@@ -22,14 +22,18 @@ Automate the creation of professional compliance reports in PDF format with this
    ```bash
    git clone <your-repo-url>
    cd <repo-folder>
+
+---
    
-#Set up a virtual environment
+## Set up a virtual environment
 
 python -m venv venv
 source venv/bin/activate   # Linux / Mac
 venv\Scripts\activate      # Windows
 
-#Project Structure
+---
+
+## Project Structure
 .
 ├── report_generator.py      # Core PDF generation logic
 ├── main.py                  # Example execution script
