@@ -1,0 +1,6 @@
+# Ignore everything by default
+*
+
+# Explicitly allow only these files
+!README.md
+!compliance_report.py
